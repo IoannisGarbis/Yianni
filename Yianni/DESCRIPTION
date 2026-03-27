@@ -1,0 +1,20 @@
+Package: Yianni
+Title: Simple Tools for Data Visualization and Basic Analysis
+Version: 0.0.0.9000
+Authors@R:
+    person("Ioannis", "Garbis", , "ioannisgarbis@usf.edu", role = c("aut", "cre"))
+Description: The Yianni package provides simple and efficient tools for
+    creating data visualizations and performing basic data analysis in R.
+    It is designed for students and beginners who want to quickly generate
+    clear plots and summaries without writing complex code.
+Depends: R (>= 3.1.2)
+Imports:
+    ggplot2,
+    dplyr
+License: CC0
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+URL: https://github.com/IoannisGarbis/Yianni
+BugReports: https://github.com/IoannisGarbis/Yianni/issues
